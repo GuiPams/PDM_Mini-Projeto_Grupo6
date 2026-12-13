@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme com Material Components Light -->
+    <style name="Base.Theme.ComunidadeAlerta" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorSecondary">#4CAF50</item>
+        <item name="android:forceDarkAllowed">false</item>
+
+        <!-- Status Bar com ícones escuros (relógio/bateria visíveis) -->
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Navigation Bar com ícones escuros -->
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

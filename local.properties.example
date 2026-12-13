@@ -1,0 +1,6 @@
+# Copie estas propriedades para o ficheiro local.properties (ignorado pelo Git)
+# e substitua pelos valores reais do projeto Supabase (fornecidos por canal reservado).
+
+sdk.dir=CAMINHO_PARA_O_ANDROID_SDK
+SUPABASE_URL=https://SEU-PROJETO.supabase.co/
+SUPABASE_ANON_KEY=SUA_CHAVE_PUBLISHABLE_OU_ANON_DO_SUPABASE
